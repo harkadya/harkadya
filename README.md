@@ -21,13 +21,6 @@
   </a>
 </div>
 
-<br />
-
-<div align="center">
-  <img src="https://img.shields.io/github/followers/harkadya?style=social" alt="GitHub Followers" />
-  <img src="https://komarev.com/ghpvc/?username=harkadya&style=flat-square&color=blue" alt="Profile Views" />
-</div>
-
 ---
 
 ## 👩‍💻 About Me
@@ -41,8 +34,6 @@ I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer an
 - Enhancing access management workflows and IAM tools at Siemens  
 - Building personal Android and web projects (check my Portfolio below)  
 - Diving deep into **AI & Machine Learning** concepts and prototypes
-
----
 
 ---
 
