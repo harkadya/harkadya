@@ -23,7 +23,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👨🏻‍💻 About Me
 
 I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer and IT Operations Professional based in Lisbon, Portugal. By day, I oversee access management systems at **Siemens**, ensuring secure and efficient operations. By night, I craft Android apps, build websites, and create engaging social media content.
 
