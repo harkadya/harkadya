@@ -32,14 +32,21 @@ I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer an
 ## 🔭 What I'm Working On
 
 - Enhancing access management workflows and IAM tools at Siemens  
-- Building personal Android and web projects (check my Portfolio below)  
-- Diving deep into **AI & Machine Learning** concepts and prototypes
+- Building a suite of self-hosted personal tools in plain PHP + MySQL, deployed on shared hosting  
+- Automating my dev workflow with **Claude Code** (AI-assisted coding, from scaffolding to deploy docs)
 
 ---
 
 ## 💻 Featured Work
 
-- 🔗 [Portfolio](https://harkadya.com/work) – Explore my apps, websites, and creative projects  
+Personal web apps — no-build-step PHP + MySQL + vanilla JS, deployed on DreamHost behind Cloudflare:
+
+- 🏠 **HomeDashboard** – Household dashboard tying my personal tools together  
+- 💶 **BudgetPlanner** – Personal budgeting and expense tracking  
+- 🏋️ **FitTracker** – Workout and fitness logging  
+- 🐷 **Tresury** – Personal finance / treasury tracker  
+
+- 🔗 [Portfolio](https://harkadya.com/work) – Apps, websites, and creative projects  
 - 📝 [Blog](https://harkadya.com/blog) – Thoughts on web development, Android, and tech trends
 
 ---
@@ -57,8 +64,18 @@ I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer an
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" alt="WordPress" height="35" />
+</p>
+
+**Databases & Infrastructure**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" alt="Apache" height="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" height="35" />
 </p>
 
 **Tools & Platforms**
@@ -66,7 +83,6 @@ I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer an
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" height="35" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" height="35" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" height="35" />
 </p>
 
