@@ -33,7 +33,7 @@ I'm João Alves (online as **Harkadya**), a passionate Web & Mobile Developer an
 
 - Enhancing access management workflows and IAM tools at Siemens  
 - Building a suite of self-hosted personal tools in plain PHP + MySQL, deployed on shared hosting  
-- Automating my dev workflow with **Claude Code** (AI-assisted coding, from scaffolding to deploy docs)
+- Automating my dev workflow with (AI-assisted coding, from scaffolding to deploy docs)
 
 ---
 
